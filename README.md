@@ -129,6 +129,7 @@ Install Ruflo as a native Claude Code plugin -- adds skills, commands, agents, a
 |--------|-------------|
 | **ruflo-wasm** | Run sandboxed WebAssembly agents |
 | **ruflo-plugin-creator** | Scaffold, validate, and publish your own plugins |
+| **bite-webhook** | Send Ruflo proposal and swarm lifecycle events to Bite via signed webhooks |
 
 #### Domain-Specific
 
